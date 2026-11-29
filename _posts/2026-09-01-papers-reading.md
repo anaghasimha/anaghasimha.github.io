@@ -173,4 +173,30 @@ Introduces a method for detecting diachronic semantic shift using SGNS embedding
 **Mikolov et al. "Distributed representations of words and phrases and their compositionality"**
 Introduces Skip-gram with Negative Sampling (SGNS). Trains static word vectors from co-occurrence patterns one vector per word type.
 
+---
+
+**Hovy et al. "The Social Impact of Natural Language Processing"**
+They discuss the ethical considerations while building NLP tools. They highlight some ways in which NLP can introduce bias, overgeneralization and some solutions for it. Worth considering while building NLP systems to not introduce more such bias into the system.
+
+---
+
+**Sap et al. “Social Bias Frames: Reasoning about Social and Power Implications of Language”**
+Discusses the unstated meanings in a post, but they treat the construct itself to be stable. 
+
+---
+
+**Dubbosarsky et al. “Outta Control: Laws of Semantic Change and Inherent Biases in Word Representation Models”**
+Challenges Hamilton et al.’s finding that frequent words change more slowly, showing such patterns can reflect the embedding method rather than real language change. This connects to my own finding on “poor” and the fact that I need to use frequency-matched control to dig deeper into the usage of the term in treatment and control data.
+
+---
+
+**Gonen et al. "Simple, Interpretable and Stable Method for Detecting Words with Usage Change across Corpora**
+Interesting study tht uses nearest neighbors framework to understand the context in which certain words are used. This looks like better methodological choice than orthogonal procrustes, esp for communities.
+
+---
+
+**Danescu-Niculescu-Mizil et al. "No Country for Old Members: User Lifecycle and Linguistic Change in Online Communities"**
+Discusses the interplay of languages and members of a Beer Review platform and how member linguistics change from when the enter the platform to when they exit it. A study that I can use to analyse user behavior for external events
+
+
 *Updated regularly. These are my honest takeaways, not summaries.*
