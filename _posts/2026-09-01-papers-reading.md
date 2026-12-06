@@ -191,12 +191,29 @@ Challenges Hamilton et al.’s finding that frequent words change more slowly, s
 ---
 
 **Gonen et al. "Simple, Interpretable and Stable Method for Detecting Words with Usage Change across Corpora**
-Interesting study tht uses nearest neighbors framework to understand the context in which certain words are used. This looks like better methodological choice than orthogonal procrustes, esp for communities.
+Interesting study that uses nearest neighbors framework to understand the context in which certain words are used. This looks like better methodological choice than orthogonal procrustes, esp for communities.
 
 ---
 
 **Danescu-Niculescu-Mizil et al. "No Country for Old Members: User Lifecycle and Linguistic Change in Online Communities"**
 Discusses the interplay of languages and members of a Beer Review platform and how member linguistics change from when the enter the platform to when they exit it. A study that I can use to analyse user behavior for external events
 
+---
 
-*Updated regularly. These are my honest takeaways, not summaries.*
+**Zhang et al. "Community Identity and User Engagement in a Multi-Community Landscape"**
+They discuss how language used by communities are temporally dynamic and distinctive. Uses data from multiple generic subreddits like cooking, naruto, babybumps, seahawks. they use snapshot language models to learn semantics for a particular time and build their own typology. Limitation is they treat community identity as a static property and they consider only 2 ways to build this identity.
+
+---
+
+## December 2026
+
+**Lazer et al. "Computational Social Science"**
+They encourage more research in social science, some challenges and some uses.
+
+---
+
+**Mamie et al. "Are Anti-Feminist Communities Gateways to the Far Right? Evidence from Reddit and YouTube"**
+Discuss the overlap between MGTOW, PUA, Incel communities that are anti-feminist and Alt-right communities. They use youtube and reddit data of both these communities. They do this analysis through user base similarity. Limitation is that they do not look at the cause for such migration which can be more interesting to learn why these migrations happen in the first place.
+
+
+
