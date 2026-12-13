@@ -215,5 +215,11 @@ They encourage more research in social science, some challenges and some uses.
 **Mamie et al. "Are Anti-Feminist Communities Gateways to the Far Right? Evidence from Reddit and YouTube"**
 Discuss the overlap between MGTOW, PUA, Incel communities that are anti-feminist and Alt-right communities. They use youtube and reddit data of both these communities. They do this analysis through user base similarity. Limitation is that they do not look at the cause for such migration which can be more interesting to learn why these migrations happen in the first place.
 
+---
+
+**Waseem et al. "Understanding Abuse:A Typology of Abusive Language Detection Subtasks"**
+They discuss the nuances of defining abuse and how prior work has treated it inconsistently. They also provide some solutions for defining abuse in a social media setting.
+
+
 
 
