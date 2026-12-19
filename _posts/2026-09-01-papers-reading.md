@@ -220,6 +220,29 @@ Discuss the overlap between MGTOW, PUA, Incel communities that are anti-feminist
 **Waseem et al. "Understanding Abuse:A Typology of Abusive Language Detection Subtasks"**
 They discuss the nuances of defining abuse and how prior work has treated it inconsistently. They also provide some solutions for defining abuse in a social media setting.
 
+---
+
+**Zeynep Tufekci “Big Questions for Social Media Big Data: Representativeness, Validity and Other Methodological Pitfalls”.**
+The paper talks about the challenges in social media analysis. Although a bit old, there are some points like understanding what the post refers to before labeling them, which can still be a challenge even with modern technological innovation
+
+---
+
+**Vosoughi et al. "The Spread of True and False News Online".**
+This paper talks about the rate at which true and false news spreads online noting that false posts travel faster than truth and highlights some reasons for this behavior.
+
+---
+
+**Kramer et al. “Experimental evidence of massive-scale emotional contagion through social networks”.**
+This paper discusses how people respond to positive vs. negative news in Facebook, how their network feed can make them happy/sad. But it is unclear if the users were informed of this research that they took part in, the paper does not clarify that.
+
+---
+
+**Basile et al. “We Need to Consider Disagreement in Evaluation”.**
+This paper talks about the challenges of annotation disagreement in subjective tasks. But they consider this disagreement as valuable and obtain better results in training because of this inclusion. They also highlight that we need not consider “gold” labels as the truth. 
+
+
+
+
 
 
 
