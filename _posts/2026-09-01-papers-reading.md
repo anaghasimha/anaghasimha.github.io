@@ -240,6 +240,11 @@ This paper discusses how people respond to positive vs. negative news in Faceboo
 **Basile et al. “We Need to Consider Disagreement in Evaluation”.**
 This paper talks about the challenges of annotation disagreement in subjective tasks. But they consider this disagreement as valuable and obtain better results in training because of this inclusion. They also highlight that we need not consider “gold” labels as the truth. 
 
+---
+
+**Dixon et al. “Measuring and Mitigating Unintended Bias in Text Classification”**
+This paper notes that models that rate comments as toxic, learn so from examples. So they write simple template sentences like “ I am a ___ person” and fill it with different identity terms. They check if the model’s toxicity scores change with terms. If they do, then it is biased. They add more non-toxic example sentences so that the model stops linking the identity terms to toxicity. 
+
 
 
 
